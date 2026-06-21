@@ -1,0 +1,21 @@
+text,label
+"Congratulations! You won a free iPhone. Click here now!",phishing
+"Urgent! Verify your bank account immediately.",phishing
+"Your account has been suspended. Login now.",phishing
+"Claim your reward by clicking this link.",phishing
+"Update your password immediately.",phishing
+"You have won a lottery prize.",phishing
+"Confirm your account details now.",phishing
+"Limited time offer! Click here.",phishing
+"Security alert. Verify your information.",phishing
+"Your PayPal account requires verification.",phishing
+"Meeting scheduled for tomorrow at 10 AM.",safe
+"Please find the attached report.",safe
+"Let's have lunch tomorrow.",safe
+"Thank you for your application.",safe
+"Project submission deadline is Friday.",safe
+"Team meeting starts at 3 PM.",safe
+"Invoice attached for your purchase.",safe
+"Happy Birthday! Have a great day.",safe
+"Please review the document.",safe
+"Conference scheduled next week.",safe
